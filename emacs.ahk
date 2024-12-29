@@ -96,7 +96,11 @@ is_target()
    IfWinActive, ahk_exe CartoonAnimator.exe
       Return 1
    IfWinActive, ahk_exe Photoshop.exe
-      Return 1   
+      Return 1
+   IfWinActive, ahk_exe Moho.exe
+      Return 1
+   IfWinActive, ahk_exe zed.exe
+      Return 1
 ;   IfWinActive, ahk_exe idaq64.exe
 ;      Return 1 
 Return 0                                                            
@@ -595,18 +599,18 @@ If is_target()
   Else                                                                
     backward_char()                                                   
   Return
-^vk6D:: ;; numpadsub
-  If is_target()                                                      
-    Send %A_ThisHotkey%
-  Else
-    go_back()
-  Return
-^vk6B:: ;; numpadadd
-  If is_target()                                                      
-    Send %A_ThisHotkey%
-  Else
-    go_forward()
-  Return
+; ^vk6D:: ;; numpadsub
+;   If is_target()                                                      
+;     Send %A_ThisHotkey%
+;   Else
+;     go_back()
+;   Return
+; ^vk6B:: ;; numpadadd
+;   If is_target()                                                      
+;     Send %A_ThisHotkey%
+;   Else
+;     go_forward()
+;   Return
 !b::                                                                  
   If is_target()                                                      
     Send %A_ThisHotkey%                                               
