@@ -101,8 +101,14 @@ is_target()
       Return 1
    IfWinActive, ahk_exe zed.exe
       Return 1
-;   IfWinActive, ahk_exe idaq64.exe
-;      Return 1 
+   IfWinActive, ahk_exe SketchUp.exe
+      Return 1
+   IfWinActive, ahk_exe JianyingPro.exe
+      Return 1
+   IfWinActive, ahk_exe Adobe Premiere Pro.exe
+      Return 1 
+   IfWinActive, ahk_exe HarmonyPremium.exe
+      Return 1 
 Return 0                                                            
 }
 is_qtCreator()
