@@ -7,19 +7,18 @@
 ; Ripped from http://www49.atwiki.jp/ntemacs/pages/20.html            
 ; Thanks a lot!                                                       
 SetKeyDelay 0                                                         
-SetTitleMatchMode RegEx ; è®¾ç½®ç”¨regexåŒ¹é…çª—å£æ ‡é¢˜ï¼Œvs2010ä»¥ä¸Šéœ€è¦
+SetTitleMatchMode RegEx ; ÉèÖÃÓÃregexÆ¥Åä´°¿Ú±êÌâ£¬vs2010ÒÔÉÏĞèÒª
                                                                       
 ; turns to be 1 when ctrl-x is pressed                                
 is_pre_x = 0                                                          
 ; turns to be 1 when ctrl-space is pressed                            
 is_pre_spc = 0                                                        
-             
                                                                       
 ; Applications you want to disable emacs-like keybindings             
 ; (Please comment out applications you don't use)                     
 is_target()                                                           
 {
-    IfWinActive, ahk_exe Code.exe ; visual codeçª—å£ä¹Ÿæ˜¯ Chrome_WidgetWin_1
+    IfWinActive, ahk_exe Code.exe ; visual code´°¿ÚÒ²ÊÇ Chrome_WidgetWin_1
     Return 0    
     ;  IfWinActive,ahk_class ConsoleWindowClass ; Cygwin! sorry but I can't live without far manager                 
     ;    Return 1                                                          
@@ -44,7 +43,7 @@ is_target()
      Return 1                                                         
 ;   IfWinActive,ahk_class XEmacs ; XEmacs on Cygwin                   
 ;     Return 1                                                        
-; IfWinActive,ahk_class TXGuiFoundation ; QQæ³¨æ„è¿™ä¸ªæ³¨é‡Šç¬¦å·ï¼Œå‰é¢å¿…é¡»æœ‰ä¸ªç©ºæ ¼        
+; IfWinActive,ahk_class TXGuiFoundation ; QQ×¢ÒâÕâ¸ö×¢ÊÍ·ûºÅ£¬Ç°Ãæ±ØĞëÓĞ¸ö¿Õ¸ñ        
      ; Return 1                                                        
    IfWinActive,ahk_class Chrome_WidgetWin_1 ;                         
       Return 1                                                  
@@ -112,7 +111,6 @@ is_target()
       Return 1 
 Return 0                                                            
 }
-
 is_qtCreator()
 {
   IfWinActive, ahk_class Qt5QWindowIcon
@@ -136,7 +134,7 @@ is_explorer()
 {
   IfWinActive, ahk_class CabinetWClass
    Return 1
-  IfWinActive,ahk_class TXGuiFoundation ; QQæ³¨æ„è¿™ä¸ªæ³¨é‡Šç¬¦å·ï¼Œå‰é¢å¿…é¡»æœ‰ä¸ªç©ºæ ¼        
+  IfWinActive,ahk_class TXGuiFoundation ; QQ×¢ÒâÕâ¸ö×¢ÊÍ·ûºÅ£¬Ç°Ãæ±ØĞëÓĞ¸ö¿Õ¸ñ        
    Return 1  
   Return 0   
 }
