@@ -109,6 +109,8 @@ is_target()
       Return 1
    IfWinActive, ahk_exe HarmonyPremium.exe
       Return 1
+   IfWinActive, ahk_exe concat.exe
+    Return 1
 Return 0
 }
 
